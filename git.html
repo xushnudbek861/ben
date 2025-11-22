@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Git va GitHub – To'liq Dars (2025)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <style>
+    :root {
+      --primary: #6c63ff;
+      --dark: #0f0f1a;
+      --light: #f8f9fa;
+      --gray: #64748b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--dark);
+      color: var(--light);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: rgba(15, 15, 26, 0.95);
+      backdrop-filter: blur(10px);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      padding: 1.5rem 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #6c63ff, #00d4ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-links a {
+      color: white;
+      margin-left: 2rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(135deg, #0f0f1a 0%, #16213e 100%);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 4.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      color: #94a3b8;
+      max-width: 800px;
+      margin: 0 auto 2rem;
+    }
+
+    .btn {
+      padding: 1rem 2.5rem;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(108, 99, 255, 0.4);
+    }
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-title {
+      font-size: 3rem;
+      text-align: center;
+      margin-bottom: 4rem;
+      background: linear-gradient(90deg, #6c63ff, #00d4ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .card {
+      background: #1a1a2e;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      transition: 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-15px);
+    }
+
+    .card i {
+      font-size: 3rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    pre {
+      background: #0d0d1a;
+      padding: 1.5rem;
+      border-radius: 12px;
+      overflow-x: auto;
+      margin: 2rem 0;
+      border-left: 5px solid var(--primary);
+    }
+
+    code {
+      color: #00ff9d;
+      font-family: 'Courier New', monospace;
+    }
+
+    .steps {
+      counter-reset: step;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .step {
+      background: #1a1a2e;
+      padding: 2rem;
+      border-radius: 16px;
+      margin-bottom: 2rem;
+      position: relative;
+      padding-left: 5rem;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 2rem;
+      top: 2rem;
+      width: 50px;
+      height: 50px;
+      background: var(--primary);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 4rem;
+      background: #0b0b15;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">GitMaster.uz</div>
+        <div class="nav-links">
+          <a href="#boshlash">Boshlash</a>
+          <a href="#komandalar">Komandalar</a>
+          <a href="#loyihalar">Loyihalar</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Git va GitHub – 2025 To'liq Dars</h1>
+      <p>0 dan professional darajagacha – 1 soatda! Ish beruvchilar sizni darrov yollaydi</p>
+      <a href="#boshlash" class="btn">Darsni boshlash</a>
+    </div>
+  </section>
+
+  <section id="boshlash">
+    <div class="container">
+      <h2 class="section-title">Git nima va nima uchun kerak?</h2>
+      <div class="cards">
+        <div class="card">
+          <i class="fas fa-history"></i>
+          <h3>Vaqt mashinasi</h3>
+          <p>Har bir o‘zgarishni saqlaydi. Xato qilsangiz – 10 daqiqa oldingi holatga qaytishingiz mumkin!</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-users"></i>
+          <h3>Jamoaviy ish</h3>
+          <p>100 kishi bir loyihada ishlasa ham – hech qanday chalkashlik bo‘lmaydi</p>
+        </div>
+        <div class="card">
+          <i class="fab fa-github"></i>
+          <h3>Portfolio</h3>
+          <p>GitHub – sizning raqamli pasportingiz. Toza profil = ish taklifi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#0b0b15;">
+    <div class="container">
+      <h2 class="section-title">Git o‘rnatish va sozlash</h2>
+      <div class="steps">
+        <div class="step">
+          <h3>1. Gitni yuklab oling</h3>
+          <p><strong>Windows:</strong> <a href="https://git-scm.com/download/win"
+              style="color:var(--primary);">git-scm.com</a><br>
+            <strong>Mac:</strong> brew install git<br>
+            <strong>Linux:</strong> sudo apt install git
+          </p>
+        </div>
+        <div class="step">
+          <h3>2. Ism va email kiriting (bir marta)</h3>
+          <pre><code>git config --global user.name "Sizning Ismingiz"
+git config --global user.email "mail@gmail.com"</code></pre>
+        </div>
+        <div class="step">
+          <h3>3. GitHub’da repo yarating</h3>
+          <p>github.com → New repository → nomi yozing → Create</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="komandalar">
+    <div class="container">
+      <h2 class="section-title">Eng muhim 10 ta komanda (yodlab oling!)</h2>
+      <div class="cards">
+        <div class="card"><strong>git init</strong> → loyihani Git bilan boshlash</div>
+        <div class="card"><strong>git add .</strong> → barcha fayllarni qo‘shish</div>
+        <div class="card"><strong>git commit -m "xabar"</strong> → saqlash</div>
+        <div class="card"><strong>git push</strong> → GitHub’ga yuklash</div>
+        <div class="card"><strong>git pull</strong> → yangi o‘zgarishlarni olish</div>
+        <div class="card"><strong>git status</strong> → nima o‘zgarganini ko‘rish</div>
+        <div class="card"><strong>git log</strong> → tarixni ko‘rish</div>
+        <div class="card"><strong>git clone url</strong> → boshqa loyihani yuklab olish</div>
+      </div>
+
+      <h2 class="section-title" style="margin-top:5rem;">Birinchi loyihani GitHub’ga yuklash</h2>
+      <pre><code>mkdir my-project
+cd my-project
+git init
+echo "&lt;h1&gt;Salom GitHub!&lt;/h1&gt;" > index.html
+git add .
+git commit -m "birinchi commit"
+git branch -M main
+git remote add origin https://github.com/username/my-project.git
+git push -u origin main</code></pre>
+      <p style="text-align:center; font-size:1.5rem; margin-top:2rem;">Bajarildi! Endi GitHub’da ko‘rinasiz</p>
+    </div>
+  </section>
+
+  <section style="background:#0b0b15;" id="loyihalar">
+    <div class="container">
+      <h2 class="section-title">GitHub’da "WOW" bo‘lish uchun 5 ta loyiha</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Portfolio (React + Tailwind)</h3>
+          <p>Eng chiroyli dizayn, animatsiya</p>
+        </div>
+        <div class="card">
+          <h3>Telegram Bot (Python)</h3>
+          <p>Buyurtma, quiz, ob-havo bot</p>
+        </div>
+        <div class="card">
+          <h3>E-commerce sayt</h3>
+          <p>To‘lov tizimi bilan</p>
+        </div>
+        <div class="card">
+          <h3>Todo App (Next.js)</h3>
+          <p>Ma’lumotlar bazasi bilan</p>
+        </div>
+        <div class="card">
+          <h3>AI Chatbot</h3>
+          <p>OpenAI bilan ishlaydigan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 GitMaster.uz | Siz ham professional bo‘ling!</p>
+    <p>Telegram: @sizningusername | Email: mail@gmail.com</p>
+  </footer>
+
+</body>
+
+</html>
